@@ -1,0 +1,14 @@
+body { font-family: sans-serif; background: #fff8e7; margin: 0; padding: 12px; text-align: center; }
+h1 { color: #d62828; }
+#menu { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+#menu button { background: #2a9d8f; color: #fff; border: none; border-radius: 10px; padding: 10px 14px; font-size: 16px; }
+#menu button.active { background: #f77f00; }
+.sec { display: none; margin-top: 20px; }
+.sec.show { display: block; }
+.card { background: #fff; border-radius: 14px; padding: 12px; margin: 8px auto; max-width: 420px; box-shadow: 0 2px 6px #0002; display: flex; justify-content: space-between; font-size: 18px; }
+.card b { color: #d62828; }
+.opt { display: block; margin: 8px auto; padding: 12px; width: 80%; max-width: 360px; background: #e63946; color: #fff; border: none; border-radius: 10px; font-size: 18px; }
+#chick { position: fixed; left: 40%; top: 50%; font-size: 60px; z-index: 10; cursor: pointer; user-select: none; transition: left 2s ease-in-out, top 2s ease-in-out; }
+#chick.hop { animation: hop .5s; }
+@keyframes hop { 50% { transform: translateY(-25px) scale(1.2); } }
+#bubble { position: fixed; display: none; z-index: 11; max-width: 220px; background: #fff; border: 2px solid #f7b500; border-radius: 14px; padding: 8px 12px; font-size: 16px; }
